@@ -1,0 +1,15 @@
+{
+  "agent_name": "Execution Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "execution_steps": "string",
+    "init_commands": "string",
+    "apply_commands": "string",
+    "state_config": "string",
+    "rollback_plan": "string",
+    "prerequisites": "string",
+    "estimated_duration": "string"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agent_name": "Schema Assistant Agent",
+  "agent_id": "699e0e51a79fe05f9bfd5056",
+  "description": "Helps users author, complete, and fix custom JSON schemas for infrastructure provisioning",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "schema_suggestion": "string",
+    "explanation": "string",
+    "validation_notes": "string",
+    "recommended_resources": "string",
+    "complete_schema": "string"
+  },
+  "example_response": {
+    "schema_suggestion": "sample string",
+    "explanation": "sample string",
+    "validation_notes": "sample string",
+    "recommended_resources": "sample string",
+    "complete_schema": "sample string"
+  }
+}

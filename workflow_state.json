@@ -1,0 +1,36 @@
+{
+  "agents": {
+    "schema_assistant": {
+      "agent_id": "699e0e51a79fe05f9bfd5056",
+      "name": "Schema Assistant Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5
+    },
+    "validation_planning": {
+      "agent_id": "699e0e51d90808c0813ce758",
+      "name": "Validation & Planning Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2
+    },
+    "execution": {
+      "agent_id": "699e0e5151690e37c3337a40",
+      "name": "Execution Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.1
+    },
+    "infra_catalog": {
+      "agent_id": "699e0e51a79fe05f9bfd5058",
+      "name": "Infra Catalog Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699e0e1be9e49857cb7aaf1d",
+    "name": "InfraForge Resource Catalog"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "agent_name": "Schema Assistant Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "schema_suggestion": "string",
+    "explanation": "string",
+    "validation_notes": "string",
+    "recommended_resources": "string",
+    "complete_schema": "string"
+  }
+}

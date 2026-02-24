@@ -1,0 +1,26 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Request", "nodeCategory": "input"},
+    {"id": "schema_assistant", "type": "Agent", "label": "Schema Assistant Agent", "nodeCategory": "agent"},
+    {"id": "validation_planning", "type": "Agent", "label": "Validation & Planning Agent", "nodeCategory": "agent"},
+    {"id": "execution_agent", "type": "Agent", "label": "Execution Agent", "nodeCategory": "agent"},
+    {"id": "infra_catalog", "type": "Agent", "label": "Infra Catalog Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Agent Response", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "schema_assistant"},
+    {"source": "input_node", "target": "validation_planning"},
+    {"source": "input_node", "target": "execution_agent"},
+    {"source": "input_node", "target": "infra_catalog"},
+    {"source": "schema_assistant", "target": "output_node"},
+    {"source": "validation_planning", "target": "output_node"},
+    {"source": "execution_agent", "target": "output_node"},
+    {"source": "infra_catalog", "target": "output_node"}
+  ],
+  "agents": {
+    "schema_assistant": {"name": "Schema Assistant Agent", "agent_id": "699e0e51a79fe05f9bfd5056"},
+    "validation_planning": {"name": "Validation & Planning Agent", "agent_id": "699e0e51d90808c0813ce758"},
+    "execution": {"name": "Execution Agent", "agent_id": "699e0e5151690e37c3337a40"},
+    "infra_catalog": {"name": "Infra Catalog Agent", "agent_id": "699e0e51a79fe05f9bfd5058"}
+  }
+}

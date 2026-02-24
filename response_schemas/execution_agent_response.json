@@ -1,0 +1,26 @@
+{
+  "agent_name": "Execution Agent",
+  "agent_id": "699e0e5151690e37c3337a40",
+  "description": "Constructs final Terraform apply commands from approved plan mappings",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "execution_steps": "string",
+    "init_commands": "string",
+    "apply_commands": "string",
+    "state_config": "string",
+    "rollback_plan": "string",
+    "prerequisites": "string",
+    "estimated_duration": "string"
+  },
+  "example_response": {
+    "execution_steps": "sample string",
+    "init_commands": "sample string",
+    "apply_commands": "sample string",
+    "state_config": "sample string",
+    "rollback_plan": "sample string",
+    "prerequisites": "sample string",
+    "estimated_duration": "sample string"
+  }
+}

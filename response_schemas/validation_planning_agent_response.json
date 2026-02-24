@@ -1,0 +1,26 @@
+{
+  "agent_name": "Validation & Planning Agent",
+  "agent_id": "699e0e51d90808c0813ce758",
+  "description": "Validates JSON schemas and generates Terraform plan command mappings",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "validation_status": "string",
+    "validation_errors": "string",
+    "validation_warnings": "string",
+    "terraform_plan": "string",
+    "execution_order": "string",
+    "module_paths": "string",
+    "state_backend_config": "string"
+  },
+  "example_response": {
+    "validation_status": "sample string",
+    "validation_errors": "sample string",
+    "validation_warnings": "sample string",
+    "terraform_plan": "sample string",
+    "execution_order": "sample string",
+    "module_paths": "sample string",
+    "state_backend_config": "sample string"
+  }
+}

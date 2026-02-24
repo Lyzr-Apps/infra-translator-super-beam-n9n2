@@ -1,0 +1,15 @@
+{
+  "agent_name": "Validation & Planning Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "validation_status": "string",
+    "validation_errors": "string",
+    "validation_warnings": "string",
+    "terraform_plan": "string",
+    "execution_order": "string",
+    "module_paths": "string",
+    "state_backend_config": "string"
+  }
+}

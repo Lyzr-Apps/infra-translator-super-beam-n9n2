@@ -1,0 +1,13 @@
+{
+  "agent_name": "Infra Catalog Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "answer": "string",
+    "related_resources": "string",
+    "examples": "string",
+    "version_info": "string",
+    "compatibility_notes": "string"
+  }
+}

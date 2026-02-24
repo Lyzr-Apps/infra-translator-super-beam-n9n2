@@ -1,0 +1,22 @@
+{
+  "agent_name": "Infra Catalog Agent",
+  "agent_id": "699e0e51a79fe05f9bfd5058",
+  "description": "Answers questions about available providers, resource types, versions, and template structures",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "related_resources": "string",
+    "examples": "string",
+    "version_info": "string",
+    "compatibility_notes": "string"
+  },
+  "example_response": {
+    "answer": "sample string",
+    "related_resources": "sample string",
+    "examples": "sample string",
+    "version_info": "sample string",
+    "compatibility_notes": "sample string"
+  }
+}
